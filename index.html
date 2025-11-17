@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <meta name="description" content="" />
+  <meta name="author" content="" />
+  <title>Portfolio - Bliss Kisonga</title>
+  <!-- Favicon-->
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+  <!-- Icônes Font Awesome -->
+  <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+  <!-- Polices Google-->
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
+  <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet"
+    type="text/css" />
+  <!-- CSS du thème principal (inclut Bootstrap)-->
+  <link href="css/styles.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="css/custom-style.css" rel="stylesheet" />
+
+</head>
+
+<body id="page-top" class="bg-dark">
+
+  <!-- ===== Sidebar ===== -->
+  <div class="social-sidebar">
+    <ul class="list-unstyled m-0 p-0">
+      <!-- CV -->
+      <li class="mb-3">
+        <a href="assets/docs/Bliss_Kisonga_Resume.pdf" target="_blank" aria-label="Voir le CV">
+          <i class="fas fa-file-lines"></i>
+        </a>
+      </li>
+
+      <!-- GitHub -->
+      <li class="mb-3">
+        <a href="https://github.com/blisskisonga" target="_blank" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+      </li>
+
+      <!-- LinkedIn -->
+      <li class="mb-3">
+        <a href="https://www.linkedin.com/in/bliss-kisonga-7286a41a1/" target="_blank" aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+      </li>
+
+      <!-- E-mail -->
+      <li>
+        <a href="mailto:kisongabliss4@gmail.com" aria-label="Envoyer un e-mail">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </li>
+    </ul>
+  </div>
+
+
+  <!-- ====== Barre de navigation ====== -->
+  <nav class="navbar navbar-expand-lg navbar-dark glass-nav fixed-top shadow-sm" id="mainNav">
+    <div class="container">
+      <!-- Logo et nom -->
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+        <img src="assets/favicon.ico" alt="Logo" width="40" height="40"
+          class="d-inline-block align-text-top me-2 rounded-circle">
+        Bliss Kisonga
+      </a>
+
+      <!-- Icône hamburger -->
+      <button class="navbar-toggler text-uppercase font-weight-bold bg-primary text-white rounded" type="button"
+        data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive"
+        aria-expanded="false" aria-label="Toggle navigation">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <!-- Liens -->
+      <div class="collapse navbar-collapse" id="navbarResponsive">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item mx-2">
+            <a class="nav-link py-2 px-3 rounded-pill" href="#home">Accueil</a>
+          </li>
+          <li class="nav-item mx-2">
+            <a class="nav-link py-2 px-3 rounded-pill active" href="projets.html">Projets</a>
+          </li>
+          <li class="nav-item mx-2">
+            <a class="nav-link py-2 px-3 rounded-pill" href="competences.html">Compétences</a>
+          </li>
+          <li class="nav-item mx-2">
+            <a class="nav-link py-2 px-3 rounded-pill" href="#achievements">Réalisations</a>
+          </li>
+          <li class="nav-item mx-2">
+            <a class="nav-link py-2 px-3 rounded-pill" href="contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Section Héros ===== -->
+  <header class="hero text-white text-center d-flex align-items-center justify-content-center" id="home">
+    <div class="container position-relative home-text">
+
+      <!-- Image de profil -->
+      <img src="assets/img/IMG_6041.JPEG" alt="Photo de Bliss Kisonga" class="hero-img mb-4">
+
+      <!-- Nom -->
+      <h1 class="text-uppercase fw-bold mb-3">Je suis <span class="text-accent">Bliss Kisonga</span></h1>
+
+      <!-- Sous-titre -->
+      <p class="lead fw-light mb-3">Développeur Web | Créateur d’expériences numériques</p>
+
+      <!-- Courte biographie -->
+      <p class="bio mx-auto mb-4" style="max-width: 700px;">
+        Passionné par la technologie, j'aime concevoir des interfaces modernes, intuitives et élégantes.
+        Chaque ligne de code est pour moi une occasion de créer une expérience fluide et inspirante.
+      </p>
+
+      <!-- Boutons d'appel à l'action -->
+      <div class="d-flex justify-content-center gap-3">
+        <a href="projets.html" class="btn btn-hero btn-primary-gradient btn-lg rounded-pill px-4 fw-bold">
+          Voir mes projets
+        </a>
+        <a href="contact.html" class="btn btn-hero btn-outline-light btn-lg rounded-pill px-4 fw-bold">
+          Contactez-moi
+        </a>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- ====== Section Projets ====== -->
+  <section id="projects" class="projects-section py-5 bg-dark text-center text-white">
+    <div class="container">
+      <!-- Titre de section -->
+      <h2 class="text-uppercase fw-bold mb-4">Projets en vedette</h2>
+      <p class="text-white-50 mb-5">Voici quelques projets récents qui illustrent mes compétences.</p>
+
+      <!-- Carrousel -->
+      <div id="projectsCarousel" class="carousel slide shadow-lg rounded" data-bs-ride="carousel">
+        <!-- Indicateurs -->
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#projectsCarousel" data-bs-slide-to="0" class="active"
+            aria-current="true" aria-label="Projet 1"></button>
+          <button type="button" data-bs-target="#projectsCarousel" data-bs-slide-to="1" aria-label="Projet 2"></button>
+          <button type="button" data-bs-target="#projectsCarousel" data-bs-slide-to="2" aria-label="Projet 3"></button>
+        </div>
+
+        <!-- Intérieur du carrousel -->
+        <div class="carousel-inner rounded-4 overflow-hidden">
+
+          <!-- Projet 1 -->
+          <div class="carousel-item active">
+            <a href="projets.html" class="d-block">
+              <img src="assets/img/projet-librairie.jpg" class="d-block w-100" alt="Librairie UnPeuPlus">
+            </a>
+            <div class="carousel-caption d-md-block bg-dark bg-opacity-50 rounded p-3">
+              <h5 class="fw-bold">Librairie UnPeuPlus</h5>
+              <p>Site de librairie dynamique avec gestion des utilisateurs et commandes.</p>
+            </div>
+          </div>
+
+          <!-- Projet 2 -->
+          <div class="carousel-item">
+            <a href="projets.html" class="d-block">
+              <img src="assets/img/projet-BD.jpg" class="d-block w-100" alt="Conception de Base de Données">
+            </a>
+            <div class="carousel-caption d-md-block bg-dark bg-opacity-50 rounded p-3">
+              <h5 class="fw-bold">Conception de Base de Données</h5>
+              <p>Projet complet de conception d’une base de données MySQL incluant la normalisation, la création de
+                MCD/MLD/MPD,
+                et la mise en place de vues, déclencheurs et procédures stockées.</p>
+            </div>
+          </div>
+
+          <!-- Projet 3 -->
+          <div class="carousel-item">
+            <a href="projets.html" class="d-block">
+              <img src="assets/img/projet-portfolio.png" class="d-block w-100" alt="Portfolio Personnel">
+            </a>
+            <div class="carousel-caption d-md-block bg-dark bg-opacity-50 rounded p-3">
+              <h5 class="fw-bold">Portfolio Personnel</h5>
+              <p>Site vitrine moderne conçu avec HTML5, CSS3 et Bootstrap 5.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contrôles -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#projectsCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Précédent</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#projectsCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Suivant</span>
+        </button>
+      </div>
+
+      <!-- Bouton Voir plus -->
+      <div class="mt-4">
+        <a href="projets.html" class="btn btn-outline-light rounded-pill px-4 py-2 fw-semibold shadow-sm">
+          Voir plus <i class="fas fa-arrow-right ms-2"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Section Compétences Techniques ===== -->
+  <section class="skills-preview py-5 text-white" id="skills">
+    <div class="container text-center">
+
+      <!-- Titre -->
+      <h2 class="fw-bold mb-3">Compétences Techniques</h2>
+      <p class="text-muted mb-5">
+        Maîtrise des technologies web modernes et des langages de programmation
+      </p>
+
+      <div class="row justify-content-center g-4">
+        <!-- Carte 1 : Langages de Programmation -->
+        <div class="col-md-6 col-lg-5">
+          <div class="skill-box p-4 rounded-4 text-start">
+            <div class="d-flex align-items-center mb-3">
+              <i class="fas fa-laptop-code fa-2x text-accent me-3"></i>
+              <h5 class="fw-bold mb-0">Langages de Programmation</h5>
+            </div>
+            <p class="text-muted small mb-3">
+              Solide expérience en programmation orientée objet, fonctionnelle et procédurale.
+            </p>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="tag">C++</span>
+              <span class="tag">Python</span>
+              <span class="tag">SQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte 2 : Développement Front-End -->
+        <div class="col-md-6 col-lg-5">
+          <div class="skill-box p-4 rounded-4 text-start">
+            <div class="d-flex align-items-center mb-3">
+              <i class="fas fa-palette fa-2x text-accent me-3"></i>
+              <h5 class="fw-bold mb-0">Développement Front-End</h5>
+            </div>
+            <p class="text-muted small mb-3">
+              Création d’interfaces web modernes, responsives et performantes avec des frameworks récents.
+            </p>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">Bootstrap5</span>
+              <span class="tag">ASP.NET</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="text-muted mt-5">
+        Également compétent en développement back-end, bases de données et réseaux.
+      </p>
+
+      <a href="competences.html" class="btn btn-outline-accent mt-3 px-4 py-2 rounded-pill fw-bold">
+        Voir plus <i class="fas fa-arrow-right ms-2"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- ====== Section Réalisations et Récompenses ====== -->
+  <section id="achievements" class="achievements-section py-5">
+    <div class="container">
+      <!-- Titre de section -->
+      <h2 class="text-uppercase text-white fw-bold text-center mb-4">Réalisations et Récompenses</h2>
+      <p class="text-muted text-center mb-5">
+        Certifications et réalisations démontrant mes compétences en cybersécurité, systèmes et réseaux.
+      </p>
+
+      <!-- Grille de cartes -->
+      <div class="row g-4 justify-content-center">
+
+        <!-- Certification Cisco Networking -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm border-0 fade-in">
+            <img src="assets/img/cisco_international_sc.png" class="card-img-top"
+              alt="Certification Cisco International">
+            <div class="card-body text-center">
+              <h5 class="card-title fw-bold">Certification Cisco International</h5>
+              <p class="card-text text-muted mb-3">
+                Certification internationale Cisco attestant de mes compétences en réseaux informatiques et
+                infrastructures.
+              </p>
+              <a href="assets/docs/Cisco International Certification.pdf" target="_blank"
+                class="btn btn-outline-primary btn-sm rounded-pill">Voir la certification</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certification Cisco CyberOps -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm border-0 fade-in">
+            <img src="assets/img/Cyberops_sc.png" class="card-img-top" alt="Certification Cisco CyberOps">
+            <div class="card-body text-center">
+              <h5 class="card-title fw-bold">Cisco CyberOps Associate</h5>
+              <p class="card-text text-muted mb-3">
+                Formation avancée sur les opérations de cybersécurité : détection d’intrusions, analyse réseau et
+                gestion des incidents.
+              </p>
+              <a href="assets/docs/CyberOps Certificate Bliss Kisonga.pdf" target="_blank"
+                class="btn btn-outline-primary btn-sm rounded-pill">Voir la certification</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certification Linux Essentials -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm border-0 fade-in">
+            <img src="assets/img/Linux_sc.png" class="card-img-top" alt="Certification Linux Essentials">
+            <div class="card-body text-center">
+              <h5 class="card-title fw-bold">Certification Linux Essentials</h5>
+              <p class="card-text text-muted mb-3">
+                Délivrée par le Linux Professional Institute. Compétences en administration système, sécurité et
+                commandes Linux.
+              </p>
+              <a href="assets/docs/Linux Certificate.pdf" target="_blank"
+                class="btn btn-outline-primary btn-sm rounded-pill">Voir la certification</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ====== Footer ====== -->
+  <footer class="footer text-light pt-5 pb-3">
+    <div class="container text-center">
+      <div class="row gy-4 align-items-center">
+        <!-- Marque / À propos -->
+        <div class="col-lg-4">
+          <h5 class="fw-bold mb-3 text-uppercase text-accent">Bliss Kisonga</h5>
+          <p class="text-muted small mb-0">
+            Développeur web passionné par la création d'expériences numériques modernes et élégantes.
+          </p>
+        </div>
+
+        <!-- Liens sociaux -->
+        <div class="col-lg-4">
+          <h5 class="fw-bold mb-3 text-uppercase text-accent">Réseaux</h5>
+          <div class="d-flex justify-content-center gap-3">
+            <a href="https://github.com/blisskisonga" target="_blank" class="social-link">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://linkedin.com/in/blisskisonga" target="_blank" class="social-link">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:blisskisonga@example.com" class="social-link">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Localisation  -->
+        <div class="col-lg-4">
+          <h5 class="fw-bold mb-3 text-uppercase text-accent">Localisation</h5>
+          <p class="text-muted small mb-0 d-flex align-items-center justify-content-center gap-2">
+            <i class="fas fa-map-marker-alt text-accent"></i>
+            Moncton, Nouveau-Brunswick, Canada
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <hr class="border-secondary my-4 opacity-25" />
+
+    <!-- Copyrights-->
+    <div class="text-center small text-muted">
+      © 2025 <span class="text-accent">Bliss Kisonga</span> — Tous droits réservés.
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/scripts.js"></script>
+  <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
+
+  
+  <script>
+    // script provenant de Chatgpt
+    // Typing animation for the intro text
+    const prefix = "Je suis ";
+    const highlight = "Bliss Kisonga";
+    const typingDelay = 100;
+
+    function typeWriter(targetNode, text, onDone) {
+      let i = 0;
+      const write = () => {
+        if (i < text.length) {
+          targetNode.textContent += text.charAt(i++);
+          setTimeout(write, typingDelay);
+        } else if (onDone) {
+          onDone();
+        }
+      };
+      write();
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const heading = document.querySelector(".home-text h1");
+      if (!heading) return;
+
+      heading.textContent = "";                             // clear once
+      const prefixNode = document.createElement("span");    // plain text
+      const accentNode = document.createElement("span");    // keeps class
+      accentNode.className = "text-accent";
+
+      heading.append(prefixNode, accentNode);
+      typeWriter(prefixNode, prefix, () => typeWriter(accentNode, highlight));
+    });
+
+    // Fade in when the page loads
+    window.addEventListener("load", () => {
+      document.body.classList.add("loaded");
+    });
+
+    // Fade out before navigating to another page
+    document.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', e => {
+        const href = link.getAttribute('href');
+        if (href && !href.startsWith('#') && !href.startsWith('mailto:') && !href.startsWith('tel:') && !link.target) {
+          e.preventDefault();
+          document.body.classList.remove('loaded');
+          setTimeout(() => {
+            window.location.href = href;
+          }, 400); // Matches transition duration
+        }
+      });
+    });
+  </script>
+
+
+</body>
+
+</html>
